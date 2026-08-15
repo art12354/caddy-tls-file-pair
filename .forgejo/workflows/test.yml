@@ -1,0 +1,31 @@
+name: test
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+jobs:
+  test:
+    runs-on: git-runner-1
+    timeout-minutes: 15
+    container:
+      image: golang:1.25-bookworm
+      options: --network host
+
+    steps:
+      - name: Clone source over Tailscale
+        shell: bash
+        run: |
+          set -euxo pipefail
+          git clone --depth 1 \
+            http://100.65.161.86:3000/arthur/caddy-tls-file-pair.git \
+            /tmp/caddy-tls-file-pair
+
+      - name: Test
+        shell: bash
+        run: |
+          set -euxo pipefail
+          cd /tmp/caddy-tls-file-pair
+          go test ./...
