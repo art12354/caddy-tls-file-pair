@@ -16,7 +16,7 @@ Pin a release when building Caddy:
 
 ```bash
 xcaddy build v2.11.4 \
-  --with forgejo.arthursommer.com/arthur/caddy-tls-file-pair@v0.1.0
+  --with github.com/art12354/caddy-tls-file-pair@v0.2.0
 ```
 
 ## Caddyfile
@@ -73,3 +73,9 @@ go test ./...
 ```
 
 The project is licensed under the MIT License.
+
+## Repositories
+
+- Public/canonical module path: <https://github.com/art12354/caddy-tls-file-pair>
+- Forgejo development origin:
+  <https://forgejo.arthursommer.com/arthur/caddy-tls-file-pair>

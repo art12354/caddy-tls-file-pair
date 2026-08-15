@@ -1,4 +1,4 @@
-module forgejo.arthursommer.com/arthur/caddy-tls-file-pair
+module github.com/art12354/caddy-tls-file-pair
 
 go 1.25.1
 
